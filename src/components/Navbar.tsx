@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Coffee, Menu, ShoppingBag, X } from 'lucide-react';
+import { Link, NavLink, useLocation } from 'react-router-dom';
 
 interface NavbarProps {
   cartCount: number;
@@ -8,11 +9,11 @@ interface NavbarProps {
 }
 
 const NAV_LINKS = [
-  { label: 'Home', href: '#home' },
-  { label: 'Menu', href: '#menu' },
-  { label: 'About', href: '#about' },
-  { label: 'Gallery', href: '#gallery' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', href: '/' },
+  { label: 'Menu', href: '/menu' },
+  { label: 'About Us', href: '/about' },
+  { label: 'Offers', href: '/offers' },
+  { label: 'Contact', href: '/contact' },
 ];
 
 export const Navbar = ({
@@ -20,6 +21,7 @@ export const Navbar = ({
   onOpenCart,
   onOpenReservation,
 }: NavbarProps) => {
+  const location = useLocation();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileOpen, setIsMobileOpen] = useState(false);
 
@@ -38,9 +40,13 @@ export const Navbar = ({
 
   return (
     <>
-      <header className={`navbar ${isScrolled ? 'navbar--scrolled' : ''}`}>
+      <header
+        className={`navbar ${
+          isScrolled || location.pathname !== '/' ? 'navbar--scrolled' : ''
+        }`}
+      >
         <div className="container navbar__inner">
-          <a href="#home" className="navbar__brand" aria-label="Aurelia Highway Café Home">
+          <Link to="/" className="navbar__brand" aria-label="Aurelia Highway Café Home">
             <span className="navbar__crest">
               <Coffee size={20} strokeWidth={1.8} />
             </span>
@@ -48,15 +54,21 @@ export const Navbar = ({
               <span className="navbar__title">Aurelia</span>
               <span className="navbar__tagline">Highway Café</span>
             </span>
-          </a>
+          </Link>
 
           <nav aria-label="Primary Navigation">
             <ul className="navbar__links">
               {NAV_LINKS.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} className="navbar__link">
+                  <NavLink
+                    to={link.href}
+                    className={({ isActive }) =>
+                      `navbar__link${isActive ? ' navbar__link--active' : ''}`
+                    }
+                    end={link.href === '/'}
+                  >
                     {link.label}
-                  </a>
+                  </NavLink>
                 </li>
               ))}
             </ul>
@@ -106,14 +118,15 @@ export const Navbar = ({
           </button>
 
           {NAV_LINKS.map((link) => (
-            <a
+            <NavLink
               key={link.href}
-              href={link.href}
+              to={link.href}
               className="mobile-menu__link"
               onClick={handleMobileNavClick}
+              end={link.href === '/'}
             >
               {link.label}
-            </a>
+            </NavLink>
           ))}
 
           <button

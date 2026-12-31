@@ -1,4 +1,5 @@
 import { ArrowRight, Calendar, Sparkles } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { FALLBACK_CAFE_IMAGE, HERO_IMAGE } from '../data/menuData.ts';
 
 interface HeroProps {
@@ -32,10 +33,10 @@ export const Hero = ({ onOpenReservation }: HeroProps) => {
           </p>
 
           <div className="hero__cta-group">
-            <a href="#menu" className="btn btn--gold">
+            <Link to="/menu" className="btn btn--gold">
               <span>Explore Our Menu</span>
               <ArrowRight size={18} />
-            </a>
+            </Link>
 
             <button
               type="button"

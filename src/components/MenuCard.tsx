@@ -28,10 +28,10 @@ export const MenuCard = ({
           }}
         />
         <div className="menu-card__badges">
-          {item.badge === 'Bestseller' && (
+          {(item.badge === 'Bestseller' || item.popular) && (
             <span className="menu-card__badge menu-card__badge--bestseller">
               <Award size={12} />
-              Bestseller
+              {item.popular ? 'Popular' : 'Bestseller'}
             </span>
           )}
           {item.badge === 'Featured' && (
@@ -40,11 +40,16 @@ export const MenuCard = ({
               Featured
             </span>
           )}
-          <span
-            className={`diet-dot ${item.isVeg ? '' : 'diet-dot--nonveg'}`}
-            title={item.isVeg ? 'Vegetarian' : 'Non-Vegetarian'}
-            aria-label={item.isVeg ? 'Vegetarian' : 'Non-Vegetarian'}
-          />
+          {item.isVeg !== undefined && (
+            <span
+              className={`diet-dot ${item.isVeg ? '' : 'diet-dot--nonveg'}`}
+              title={item.isVeg ? 'Vegetarian' : 'Non-Vegetarian'}
+              aria-label={item.isVeg ? 'Vegetarian' : 'Non-Vegetarian'}
+            />
+          )}
+          {item.isAvailable === false && (
+            <span className="menu-card__badge">Currently unavailable</span>
+          )}
         </div>
       </div>
 
@@ -61,9 +66,10 @@ export const MenuCard = ({
               type="button"
               className="add-btn"
               onClick={() => onAddToCart(item)}
+              disabled={item.isAvailable === false}
             >
               <ShoppingBag size={15} />
-              <span>Add to Cart</span>
+              <span>{item.isAvailable === false ? 'Unavailable' : 'Add to Cart'}</span>
             </button>
           ) : (
             <div className="qty-stepper" aria-label={`Quantity for ${item.name}`}>

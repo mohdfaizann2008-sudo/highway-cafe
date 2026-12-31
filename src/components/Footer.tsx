@@ -1,6 +1,7 @@
 import { Coffee } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { FacebookIcon, InstagramIcon, TwitterIcon } from './SocialIcons.tsx';
-import { MENU_CATEGORIES } from '../types/index.ts';
+import { PRODUCT_CATEGORIES } from '../types/index.ts';
 import type { FilterCategory } from '../types/index.ts';
 
 interface FooterProps {
@@ -9,19 +10,16 @@ interface FooterProps {
 }
 
 const QUICK_LINKS = [
-  { label: 'Home', href: '#home' },
-  { label: 'Our Menu', href: '#menu' },
-  { label: 'About Us', href: '#about' },
-  { label: 'Special Offers', href: '#offers' },
-  { label: 'Gallery', href: '#gallery' },
-  { label: 'Contact & Map', href: '#contact' },
+  { label: 'Home', href: '/' },
+  { label: 'Our Menu', href: '/menu' },
+  { label: 'About Us', href: '/about' },
+  { label: 'Special Offers', href: '/offers' },
+  { label: 'Contact & Map', href: '/contact' },
 ];
 
 export const Footer = ({ onSelectCategory, onShowToast }: FooterProps) => {
   const handleCategoryJump = (category: FilterCategory) => {
     onSelectCategory(category);
-    const menuEl = document.getElementById('menu');
-    menuEl?.scrollIntoView({ behavior: 'smooth' });
   };
 
   return (
@@ -29,7 +27,7 @@ export const Footer = ({ onSelectCategory, onShowToast }: FooterProps) => {
       <div className="container">
         <div className="footer__grid">
           <div>
-            <a href="#home" className="navbar__brand">
+            <Link to="/" className="navbar__brand">
               <span className="navbar__crest">
                 <Coffee size={20} strokeWidth={1.8} />
               </span>
@@ -37,7 +35,7 @@ export const Footer = ({ onSelectCategory, onShowToast }: FooterProps) => {
                 <span className="navbar__title">Aurelia</span>
                 <span className="navbar__tagline">Highway Café</span>
               </span>
-            </a>
+            </Link>
 
             <p className="footer__desc">
               A warm, unhurried roadside sanctuary offering single-origin
@@ -87,9 +85,9 @@ export const Footer = ({ onSelectCategory, onShowToast }: FooterProps) => {
             <ul className="footer__list">
               {QUICK_LINKS.map((link) => (
                 <li key={link.href}>
-                  <a href={link.href} className="footer__link">
+                  <Link to={link.href} className="footer__link">
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -98,15 +96,15 @@ export const Footer = ({ onSelectCategory, onShowToast }: FooterProps) => {
           <div>
             <h4 className="footer__heading">Menu Categories</h4>
             <ul className="footer__categories">
-              {MENU_CATEGORIES.map((category) => (
+              {PRODUCT_CATEGORIES.map((category) => (
                 <li key={category}>
-                  <button
-                    type="button"
+                  <Link
+                    to="/menu"
                     className="footer__link"
                     onClick={() => handleCategoryJump(category)}
                   >
                     {category}
-                  </button>
+                  </Link>
                 </li>
               ))}
             </ul>

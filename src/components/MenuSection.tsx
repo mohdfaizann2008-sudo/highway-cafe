@@ -1,6 +1,5 @@
 import { useMemo } from 'react';
 import { Coffee, Search, X } from 'lucide-react';
-import { MENU_CATEGORIES } from '../types/index.ts';
 import type { CartItem, FilterCategory, MenuItem } from '../types/index.ts';
 import { CategoryFilter } from './CategoryFilter.tsx';
 import { MenuCard } from './MenuCard.tsx';
@@ -27,17 +26,17 @@ export const MenuSection = ({
   onUpdateQuantity,
 }: MenuSectionProps) => {
   const allCategories: FilterCategory[] = useMemo(
-    () => ['All', ...MENU_CATEGORIES],
-    [],
+    () => ['All', ...new Set(items.map((item) => item.category))],
+    [items],
   );
 
   const categoryCounts = useMemo(() => {
-    const counts = { All: items.length } as Record<FilterCategory, number>;
-    for (const category of MENU_CATEGORIES) {
+    const counts = {} as Record<FilterCategory, number>;
+    for (const category of allCategories) {
       counts[category] = items.filter((item) => item.category === category).length;
     }
     return counts;
-  }, [items]);
+  }, [allCategories, items]);
 
   const quantityMap = useMemo(() => {
     const map = new Map<string, number>();
@@ -116,7 +115,7 @@ export const MenuSection = ({
             <h3 className="menu-empty__title">No dishes match your search</h3>
             <p className="menu-empty__desc">
               Try searching for another dish or reset your category filter to
-              explore all 68 items.
+              explore the full menu.
             </p>
             <button
               type="button"

@@ -1,4 +1,5 @@
 import { useState, type SubmitEvent } from 'react';
+import { Link } from 'react-router-dom';
 import {
   Check,
   Minus,
@@ -145,13 +146,13 @@ export const Cart = ({
                 Add handcrafted coffees, wood-fired pizzas, or warm desserts
                 from our menu to get started.
               </p>
-              <a
-                href="#menu"
+              <Link
+                to="/menu"
                 className="btn btn--espresso"
                 onClick={handleClose}
               >
                 Browse Menu
-              </a>
+              </Link>
             </div>
           ) : (
             <>

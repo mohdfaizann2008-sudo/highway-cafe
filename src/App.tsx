@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Check } from 'lucide-react';
+import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import './App.css';
 import { About } from './components/About.tsx';
 import { Cart } from './components/Cart.tsx';
 import { Contact } from './components/Contact.tsx';
 import { Footer } from './components/Footer.tsx';
+import { FeaturedItems } from './components/FeaturedItems.tsx';
 import { Gallery } from './components/Gallery.tsx';
 import { Hero } from './components/Hero.tsx';
 import { MenuSection } from './components/MenuSection.tsx';
@@ -12,15 +14,29 @@ import { Navbar } from './components/Navbar.tsx';
 import { ReservationModal } from './components/ReservationModal.tsx';
 import { SpecialOffers } from './components/SpecialOffers.tsx';
 import { Testimonials } from './components/Testimonials.tsx';
-import { MENU_ITEMS } from './data/menuData.ts';
+import productsData from './data/products.json';
+import { PRODUCT_CATEGORIES } from './types/index.ts';
 import type {
   CartItem,
   FilterCategory,
   MenuItem,
+  ProductCategory,
   SpecialOffer,
 } from './types/index.ts';
 
+const PRODUCT_CATEGORY_SET: ReadonlySet<string> = new Set(PRODUCT_CATEGORIES);
+const isProductCategory = (category: string): category is ProductCategory =>
+  PRODUCT_CATEGORY_SET.has(category);
+
+const MENU_ITEMS: MenuItem[] = productsData.map((item) => {
+  if (!isProductCategory(item.category)) {
+    throw new Error(`Unsupported product category: ${item.category}`);
+  }
+  return { ...item, category: item.category };
+});
+
 const App = () => {
+  const location = useLocation();
   const [selectedCategory, setSelectedCategory] =
     useState<FilterCategory>('All');
   const [searchQuery, setSearchQuery] = useState('');
@@ -48,6 +64,10 @@ const App = () => {
       }
     };
   }, []);
+
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }, [location.pathname]);
 
   const totalCartCount = useMemo(
     () => cartItems.reduce((sum, entry) => sum + entry.quantity, 0),
@@ -119,34 +139,72 @@ const App = () => {
       />
 
       <main>
-        <Hero onOpenReservation={() => setIsReservationOpen(true)} />
-
-        <About />
-
-        <SpecialOffers onAddOfferCombo={handleAddOfferCombo} />
-
-        <MenuSection
-          items={MENU_ITEMS}
-          selectedCategory={selectedCategory}
-          onSelectCategory={setSelectedCategory}
-          searchQuery={searchQuery}
-          onSearchChange={setSearchQuery}
-          cartItems={cartItems}
-          onAddToCart={handleAddToCart}
-          onUpdateQuantity={handleUpdateQuantity}
-        />
-
-        <Gallery />
-
-        <Testimonials />
-
-        <Contact onShowToast={showToast} />
+        <Routes>
+          <Route
+            path="/"
+            element={
+              <>
+                <Hero onOpenReservation={() => setIsReservationOpen(true)} />
+                <FeaturedItems
+                  items={MENU_ITEMS}
+                  cartItems={cartItems}
+                  onAddToCart={handleAddToCart}
+                  onUpdateQuantity={handleUpdateQuantity}
+                />
+                <section className="home-promo">
+                  <div className="container home-promo__inner">
+                    <div>
+                      <span className="section-eyebrow">A little more to love</span>
+                      <h2>Make the miles memorable.</h2>
+                      <p>
+                        Discover seasonal pairings and thoughtful offers from
+                        the Aurelia kitchen.
+                      </p>
+                    </div>
+                    <Link to="/offers" className="btn btn--gold">
+                      Explore Offers
+                    </Link>
+                  </div>
+                </section>
+                <Testimonials />
+              </>
+            }
+          />
+          <Route
+            path="/menu"
+            element={
+              <MenuSection
+                items={MENU_ITEMS}
+                selectedCategory={selectedCategory}
+                onSelectCategory={setSelectedCategory}
+                searchQuery={searchQuery}
+                onSearchChange={setSearchQuery}
+                cartItems={cartItems}
+                onAddToCart={handleAddToCart}
+                onUpdateQuantity={handleUpdateQuantity}
+              />
+            }
+          />
+          <Route
+            path="/about"
+            element={
+              <>
+                <About />
+                <Gallery />
+                <Testimonials />
+              </>
+            }
+          />
+          <Route
+            path="/offers"
+            element={<SpecialOffers onAddOfferCombo={handleAddOfferCombo} />}
+          />
+          <Route path="/contact" element={<Contact onShowToast={showToast} />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
+        </Routes>
       </main>
 
-      <Footer
-        onSelectCategory={setSelectedCategory}
-        onShowToast={showToast}
-      />
+      <Footer onSelectCategory={setSelectedCategory} onShowToast={showToast} />
 
       <Cart
         isOpen={isCartOpen}

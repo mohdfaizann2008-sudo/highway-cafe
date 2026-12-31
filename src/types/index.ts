@@ -12,19 +12,35 @@ export const MENU_CATEGORIES = [
 
 export type MenuCategory = (typeof MENU_CATEGORIES)[number];
 
-export type FilterCategory = 'All' | MenuCategory;
+export const PRODUCT_CATEGORIES = [
+  'Burgers',
+  'Pizza',
+  'Sandwiches',
+  'Pasta',
+  'Starters',
+  'Desserts',
+  'Coffee',
+  'Cold Beverages',
+  'Milkshakes',
+] as const;
+
+export type ProductCategory = (typeof PRODUCT_CATEGORIES)[number];
+
+export type FilterCategory = 'All' | MenuCategory | ProductCategory;
 
 export type MenuBadge = 'Bestseller' | 'Featured';
 
 export interface MenuItem {
   id: string;
   name: string;
-  category: MenuCategory;
+  category: MenuCategory | ProductCategory;
   price: number;
   description: string;
   image: string;
-  isVeg: boolean;
+  isVeg?: boolean;
   badge?: MenuBadge;
+  popular?: boolean;
+  isAvailable?: boolean;
 }
 
 export interface CartItem {

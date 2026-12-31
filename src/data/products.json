@@ -1,0 +1,452 @@
+[
+  {
+    "id": "burger-aurelia-smash",
+    "name": "Aurelia Double Smash",
+    "category": "Burgers",
+    "description": "Two seared beef patties, aged cheddar, caramelised onion, and house pepper sauce in a toasted brioche bun.",
+    "price": 489,
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "burger-classic-cheese",
+    "name": "Classic Cheese Burger",
+    "category": "Burgers",
+    "description": "Grilled beef, mature cheddar, crisp lettuce, tomato, and house-made burger relish.",
+    "price": 369,
+    "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "burger-smoky-paneer",
+    "name": "Smoky Paneer Burger",
+    "category": "Burgers",
+    "description": "Tandoor-charred paneer, mint yoghurt, pickled onion, and crunchy slaw on a sesame bun.",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1520072959219-c595dc870360?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "burger-chicken-peri",
+    "name": "Peri Peri Chicken Burger",
+    "category": "Burgers",
+    "description": "Crispy chicken thigh glazed with smoky peri peri, shredded lettuce, and cooling herb mayo.",
+    "price": 399,
+    "image": "https://images.unsplash.com/photo-1606755962773-d324e0a13086?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "burger-mushroom-swiss",
+    "name": "Wild Mushroom Swiss Burger",
+    "category": "Burgers",
+    "description": "Grilled beef, Swiss cheese, buttery wild mushrooms, and truffle aioli.",
+    "price": 459,
+    "image": "https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "pizza-margherita",
+    "name": "Wood-Fired Margherita",
+    "category": "Pizza",
+    "description": "San Marzano tomato, fior di latte, fresh basil, and extra-virgin olive oil on sourdough.",
+    "price": 429,
+    "image": "https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "pizza-tandoori-paneer",
+    "name": "Tandoori Paneer Tikka",
+    "category": "Pizza",
+    "description": "Tandoori paneer, peppers, red onion, mozzarella, and coriander-mint drizzle.",
+    "price": 489,
+    "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "pizza-roasted-veg",
+    "name": "Roasted Garden Vegetable",
+    "category": "Pizza",
+    "description": "Seasonal roasted vegetables, olives, whipped ricotta, and basil pesto.",
+    "price": 459,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "pizza-smoked-chicken",
+    "name": "Smoked Chicken & Pepper",
+    "category": "Pizza",
+    "description": "Smoked chicken, charred bell peppers, mozzarella, and a gentle chilli honey finish.",
+    "price": 529,
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "pizza-four-cheese",
+    "name": "Four Cheese Bianca",
+    "category": "Pizza",
+    "description": "Mozzarella, gorgonzola, parmesan, and ricotta with rosemary and garlic cream.",
+    "price": 519,
+    "image": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "sandwich-club",
+    "name": "Highway Club Sandwich",
+    "category": "Sandwiches",
+    "description": "Triple-decker toast with grilled chicken, egg, crisp lettuce, tomato, and mustard mayo.",
+    "price": 389,
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "sandwich-caprese",
+    "name": "Caprese Ciabatta",
+    "category": "Sandwiches",
+    "description": "Fresh mozzarella, ripe tomato, basil pesto, and rocket in toasted ciabatta.",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1553909489-cd47e0ef937f?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "sandwich-paneer-tikka",
+    "name": "Paneer Tikka Melt",
+    "category": "Sandwiches",
+    "description": "Spiced paneer tikka, melted cheddar, onion, and coriander chutney on sourdough.",
+    "price": 349,
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "sandwich-grilled-chicken",
+    "name": "Herb Grilled Chicken Panini",
+    "category": "Sandwiches",
+    "description": "Rosemary chicken, provolone, sun-dried tomato, and basil aioli pressed in a crisp panini.",
+    "price": 379,
+    "image": "https://images.unsplash.com/photo-1553909489-cd47e0ef937f?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "sandwich-avocado-toast",
+    "name": "Avocado & Whipped Feta Toast",
+    "category": "Sandwiches",
+    "description": "Smashed avocado, whipped feta, chilli flakes, and lemon on toasted multigrain bread.",
+    "price": 319,
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "pasta-alfredo",
+    "name": "Creamy Chicken Alfredo",
+    "category": "Pasta",
+    "description": "Fettuccine tossed in parmesan cream with grilled chicken, cracked pepper, and parsley.",
+    "price": 459,
+    "image": "https://images.unsplash.com/photo-1645112411341-6c4fd023882c?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "pasta-arrabbiata",
+    "name": "Penne Arrabbiata",
+    "category": "Pasta",
+    "description": "Penne in slow-cooked tomato and roasted garlic sauce with chilli and fresh basil.",
+    "price": 359,
+    "image": "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "pasta-pesto",
+    "name": "Basil Pesto Fusilli",
+    "category": "Pasta",
+    "description": "Fusilli coated in fresh basil pesto with toasted pine nuts and shaved parmesan.",
+    "price": 389,
+    "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "pasta-mushroom",
+    "name": "Wild Mushroom Tagliatelle",
+    "category": "Pasta",
+    "description": "Ribbon pasta with sautéed mushrooms, thyme, parmesan, and a touch of cream.",
+    "price": 429,
+    "image": "https://images.unsplash.com/photo-1621996346565-e3d5d6281298?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "pasta-lasagna",
+    "name": "Baked Vegetable Lasagna",
+    "category": "Pasta",
+    "description": "Layers of pasta, roasted vegetables, ricotta, and tomato ragù finished with mozzarella.",
+    "price": 419,
+    "image": "https://images.unsplash.com/photo-1574894709920-11b28e7367e3?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "starter-truffle-fries",
+    "name": "Truffle Parmesan Fries",
+    "category": "Starters",
+    "description": "Golden fries tossed with truffle oil, parmesan, and finely chopped parsley.",
+    "price": 249,
+    "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "starter-chicken-wings",
+    "name": "Honey Chilli Chicken Wings",
+    "category": "Starters",
+    "description": "Crisp chicken wings lacquered in honey, chilli, toasted sesame, and spring onion.",
+    "price": 369,
+    "image": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "starter-mozzarella-sticks",
+    "name": "Mozzarella Sticks",
+    "category": "Starters",
+    "description": "Herb-crusted mozzarella fried until golden and served with warm marinara dip.",
+    "price": 289,
+    "image": "https://images.unsplash.com/photo-1548340748-6d2b7d7da280?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "starter-loaded-nachos",
+    "name": "Loaded Garden Nachos",
+    "category": "Starters",
+    "description": "Corn tortilla chips with cheddar, black beans, pico de gallo, and avocado crema.",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "starter-soup",
+    "name": "Roasted Tomato Basil Soup",
+    "category": "Starters",
+    "description": "Fire-roasted tomatoes blended with basil and cream, served with toasted sourdough.",
+    "price": 229,
+    "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "dessert-tiramisu",
+    "name": "Espresso Tiramisu",
+    "category": "Desserts",
+    "description": "Coffee-soaked savoiardi layered with mascarpone cream and a fine cocoa dusting.",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "dessert-chocolate-brownie",
+    "name": "Dark Chocolate Brownie",
+    "category": "Desserts",
+    "description": "Warm 70% cocoa brownie with toasted walnuts and a scoop of vanilla bean ice cream.",
+    "price": 269,
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "dessert-cheesecake",
+    "name": "Baked New York Cheesecake",
+    "category": "Desserts",
+    "description": "Silky vanilla cheesecake on a buttery biscuit base with seasonal berry compote.",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "dessert-lava-cake",
+    "name": "Molten Chocolate Lava Cake",
+    "category": "Desserts",
+    "description": "A warm cocoa cake with a flowing dark chocolate centre and vanilla cream.",
+    "price": 289,
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "dessert-waffles",
+    "name": "Belgian Waffles & Berries",
+    "category": "Desserts",
+    "description": "Buttermilk waffles topped with fresh berries, maple syrup, and whipped cream.",
+    "price": 319,
+    "image": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "coffee-espresso",
+    "name": "Single-Origin Espresso",
+    "category": "Coffee",
+    "description": "A balanced double shot of Chikmagalur Arabica with dark chocolate and hazelnut notes.",
+    "price": 160,
+    "image": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "coffee-cappuccino",
+    "name": "Classic Cappuccino",
+    "category": "Coffee",
+    "description": "Double espresso folded into silky steamed milk beneath a delicate layer of foam.",
+    "price": 240,
+    "image": "https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "coffee-flat-white",
+    "name": "Velvet Flat White",
+    "category": "Coffee",
+    "description": "A rich double ristretto balanced with glossy microfoam and fine latte art.",
+    "price": 250,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "coffee-mocha",
+    "name": "Belgian Mocha",
+    "category": "Coffee",
+    "description": "Espresso and steamed milk blended with Belgian chocolate and finished with cocoa.",
+    "price": 290,
+    "image": "https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "coffee-masala-chai",
+    "name": "Highway Masala Chai",
+    "category": "Coffee",
+    "description": "Slow-brewed Assam tea with fresh ginger, cardamom, and a gentle touch of spice.",
+    "price": 150,
+    "image": "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "cold-beverage-cold-brew",
+    "name": "24-Hour Cold Brew",
+    "category": "Cold Beverages",
+    "description": "Slow-steeped Chikmagalur coffee served over ice with a smooth, chocolatey finish.",
+    "price": 260,
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "cold-beverage-iced-latte",
+    "name": "Iced Vanilla Latte",
+    "category": "Cold Beverages",
+    "description": "Chilled espresso, fresh milk, and house-made vanilla syrup over clear ice.",
+    "price": 280,
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "cold-beverage-lemonade",
+    "name": "Fresh Mint Lemonade",
+    "category": "Cold Beverages",
+    "description": "Freshly squeezed lemon with muddled mint, a hint of cane sugar, and sparkling water.",
+    "price": 190,
+    "image": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "cold-beverage-mango",
+    "name": "Alphonso Mango Cooler",
+    "category": "Cold Beverages",
+    "description": "Seasonal Ratnagiri Alphonso blended with lime and crushed ice.",
+    "price": 230,
+    "image": "https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "cold-beverage-iced-tea",
+    "name": "Peach & Hibiscus Iced Tea",
+    "category": "Cold Beverages",
+    "description": "House-steeped hibiscus tea chilled with peach, lemon, and fresh garden mint.",
+    "price": 210,
+    "image": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "milkshake-classic-chocolate",
+    "name": "Classic Chocolate Shake",
+    "category": "Milkshakes",
+    "description": "Thick hand-spun vanilla ice cream blended with Belgian chocolate and cold milk.",
+    "price": 289,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "milkshake-strawberry",
+    "name": "Fresh Strawberry Shake",
+    "category": "Milkshakes",
+    "description": "Fresh strawberries and vanilla ice cream blended to a creamy, refreshing finish.",
+    "price": 299,
+    "image": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  },
+  {
+    "id": "milkshake-caramel",
+    "name": "Salted Caramel Shake",
+    "category": "Milkshakes",
+    "description": "House-made salted caramel, vanilla bean ice cream, and a crunchy biscuit topping.",
+    "price": 319,
+    "image": "https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "milkshake-cold-coffee",
+    "name": "Espresso Fudge Shake",
+    "category": "Milkshakes",
+    "description": "Chikmagalur espresso, chocolate fudge, and creamy ice cream finished with cocoa.",
+    "price": 329,
+    "image": "https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80",
+    "popular": true,
+    "isAvailable": true
+  },
+  {
+    "id": "milkshake-banana",
+    "name": "Banana Date & Almond Shake",
+    "category": "Milkshakes",
+    "description": "Ripe banana, Medjool dates, almond butter, and chilled milk for a satisfying road snack.",
+    "price": 309,
+    "image": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc?auto=format&fit=crop&w=900&q=80",
+    "popular": false,
+    "isAvailable": true
+  }
+]
